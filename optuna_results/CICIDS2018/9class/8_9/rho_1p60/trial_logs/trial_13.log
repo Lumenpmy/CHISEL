@@ -1,0 +1,7 @@
+[GPU 1] Trial 13 parameters: {'lr': 0.0005169879442298545, 'weight_decay': 9.693253593230306e-08, 'num_epoch': 41, 'patience': 4, 'batch_size': 16384, 'bs_power': 14, 'confuse_ratio': None, 'fix_ratio': 0.0}
+[Trial 13 / GPU 1] Epoch 0: val_acc=0.1794, val_loss=2.158195, best_acc=0.1794, best_loss=2.158195, early_stop=0/4
+[Trial 13 / GPU 1] Epoch 1: val_acc=0.3844, val_loss=2.105134, best_acc=0.3844, best_loss=2.105134, early_stop=0/4
+[Trial 13 / GPU 1] Epoch 2: val_acc=0.3833, val_loss=2.056777, best_acc=0.3844, best_loss=2.056777, early_stop=1/4
+[Trial 13 / GPU 1] Epoch 3: val_acc=0.3117, val_loss=2.010607, best_acc=0.3844, best_loss=2.010607, early_stop=2/4
+[Trial 13 / GPU 1] Epoch 4: val_acc=0.3094, val_loss=1.967474, best_acc=0.3844, best_loss=1.967474, early_stop=3/4
+[Trial 13 / GPU 1] Epoch 5: val_acc=0.3100, val_loss=1.926906, best_acc=0.3844, best_loss=1.926906, early_stop=4/4

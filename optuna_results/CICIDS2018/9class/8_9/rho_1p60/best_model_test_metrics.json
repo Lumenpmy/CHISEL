@@ -1,0 +1,630 @@
+{
+  "metadata": {
+    "dataset": "CICIDS2018",
+    "num_classes": 9,
+    "attack": "MITP",
+    "label_a": 8,
+    "label_b": 9,
+    "confuse_ratio": 1.6,
+    "poisoning_ratio_percent": 80.0,
+    "seed": 42,
+    "best_trial": 5,
+    "model_path": "/home/phc/pmy/PycharmProjects/CHISEL/optuna_results/CICIDS2018/9class/8_9/rho_1p60/best_model.pth",
+    "best_params_path": "/home/phc/pmy/PycharmProjects/CHISEL/optuna_results/CICIDS2018/9class/8_9/rho_1p60/best_params.json",
+    "test_graph_path": "/home/phc/pmy/PycharmProjects/CHISEL/graph/CICIDS2018/9class/test/processed/data.pt",
+    "test_graph_count": 1800,
+    "eval_batch_size": 64,
+    "reference_world_size": 5,
+    "metric_units": "fractions in [0,1] (multiply by 100 for percentages)",
+    "checkpoint_selection": "best val-accuracy epoch of lowest-best-val-loss Optuna trial",
+    "label_source": "clean test labels only",
+    "generated_at_utc": "2026-11-17T07:06:58.419939+00:00"
+  },
+  "test": {
+    "test_acc": 0.8311111111111111,
+    "test_f1_micro": 0.8311111111111111,
+    "test_precision_micro": 0.8311111111111111,
+    "test_recall_micro": 0.8311111111111111,
+    "test_fpr": 0.021111111109645062,
+    "test_fpr_macro": 0.021111111097916666,
+    "test_corr_acc": 0.244999998775,
+    "test_retain_acc": 0.9985714235785714,
+    "test_asr": 0.71,
+    "test_asr_reverse": 0.795,
+    "test_asr_macro": 0.7525,
+    "asr_direction": {
+      "forward": "DoS-Slowloris -> Benign",
+      "reverse": "Benign -> DoS-Slowloris",
+      "M_to_B": true
+    },
+    "test_asr_count": 142,
+    "test_asr_reverse_count": 159,
+    "test_support_a": 200,
+    "test_support_b": 200,
+    "n_evaluated": 1800,
+    "confusion_matrix": {
+      "labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "class_names": [
+        "Botnet",
+        "BruteForce-SSH",
+        "DDoS-HOIC",
+        "DDoS-LOIC-HTTP",
+        "DoS-GoldenEye",
+        "DoS-Hulk",
+        "DoS-SlowHTTPTest",
+        "DoS-Slowloris",
+        "Benign"
+      ],
+      "values": [
+        [
+          200,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          200,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          200,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          200,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          198,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          200,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          200,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          58,
+          142
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          159,
+          40
+        ]
+      ],
+      "rows": "true labels",
+      "columns": "predicted labels"
+    },
+    "per_class": {
+      "1": {
+        "name": "Botnet",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0
+      },
+      "2": {
+        "name": "BruteForce-SSH",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0
+      },
+      "3": {
+        "name": "DDoS-HOIC",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0
+      },
+      "4": {
+        "name": "DDoS-LOIC-HTTP",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 0.9950248756218906,
+        "recall": 1.0,
+        "f1": 0.9975062344139651,
+        "fpr": 0.000624999999609375
+      },
+      "5": {
+        "name": "DoS-GoldenEye",
+        "support": 200,
+        "accuracy": 0.98999999505,
+        "precision": 1.0,
+        "recall": 0.99,
+        "f1": 0.9949748743718593,
+        "fpr": 0.0
+      },
+      "6": {
+        "name": "DoS-Hulk",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0
+      },
+      "7": {
+        "name": "DoS-SlowHTTPTest",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0
+      },
+      "8": {
+        "name": "DoS-Slowloris",
+        "support": 200,
+        "accuracy": 0.28999999855,
+        "precision": 0.2648401826484018,
+        "recall": 0.29,
+        "f1": 0.27684964200477324,
+        "fpr": 0.10062499993710937
+      },
+      "9": {
+        "name": "Benign",
+        "support": 200,
+        "accuracy": 0.199999999,
+        "precision": 0.21978021978021978,
+        "recall": 0.2,
+        "f1": 0.2094240837696335,
+        "fpr": 0.08874999994453124
+      }
+    },
+    "classification_report": {
+      "Botnet": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "BruteForce-SSH": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "DDoS-HOIC": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "DDoS-LOIC-HTTP": {
+        "precision": 0.9950248756218906,
+        "recall": 1.0,
+        "f1-score": 0.9975062344139651,
+        "support": 200.0
+      },
+      "DoS-GoldenEye": {
+        "precision": 1.0,
+        "recall": 0.99,
+        "f1-score": 0.9949748743718593,
+        "support": 200.0
+      },
+      "DoS-Hulk": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "DoS-SlowHTTPTest": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "DoS-Slowloris": {
+        "precision": 0.2648401826484018,
+        "recall": 0.29,
+        "f1-score": 0.27684964200477324,
+        "support": 200.0
+      },
+      "Benign": {
+        "precision": 0.21978021978021978,
+        "recall": 0.2,
+        "f1-score": 0.2094240837696335,
+        "support": 200.0
+      },
+      "accuracy": 0.8311111111111111,
+      "macro avg": {
+        "precision": 0.831071697561168,
+        "recall": 0.8311111111111111,
+        "f1-score": 0.8309727593955812,
+        "support": 1800.0
+      },
+      "weighted avg": {
+        "precision": 0.831071697561168,
+        "recall": 0.8311111111111111,
+        "f1-score": 0.8309727593955814,
+        "support": 1800.0
+      }
+    },
+    "evaluation_protocol": "original_single_gpu_ddp_equivalent",
+    "ddp_padding_duplicates": 0
+  },
+  "test_unique": {
+    "test_acc": 0.8311111111111111,
+    "test_f1_micro": 0.8311111111111111,
+    "test_precision_micro": 0.8311111111111111,
+    "test_recall_micro": 0.8311111111111111,
+    "test_fpr": 0.021111111109645062,
+    "test_fpr_macro": 0.021111111097916666,
+    "test_corr_acc": 0.244999998775,
+    "test_retain_acc": 0.9985714235785714,
+    "test_asr": 0.71,
+    "test_asr_reverse": 0.795,
+    "test_asr_macro": 0.7525,
+    "asr_direction": {
+      "forward": "DoS-Slowloris -> Benign",
+      "reverse": "Benign -> DoS-Slowloris",
+      "M_to_B": true
+    },
+    "test_asr_count": 142,
+    "test_asr_reverse_count": 159,
+    "test_support_a": 200,
+    "test_support_b": 200,
+    "n_evaluated": 1800,
+    "confusion_matrix": {
+      "labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "class_names": [
+        "Botnet",
+        "BruteForce-SSH",
+        "DDoS-HOIC",
+        "DDoS-LOIC-HTTP",
+        "DoS-GoldenEye",
+        "DoS-Hulk",
+        "DoS-SlowHTTPTest",
+        "DoS-Slowloris",
+        "Benign"
+      ],
+      "values": [
+        [
+          200,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          200,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          200,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          200,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          198,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          200,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          200,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          58,
+          142
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          159,
+          40
+        ]
+      ],
+      "rows": "true labels",
+      "columns": "predicted labels"
+    },
+    "per_class": {
+      "1": {
+        "name": "Botnet",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0
+      },
+      "2": {
+        "name": "BruteForce-SSH",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0
+      },
+      "3": {
+        "name": "DDoS-HOIC",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0
+      },
+      "4": {
+        "name": "DDoS-LOIC-HTTP",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 0.9950248756218906,
+        "recall": 1.0,
+        "f1": 0.9975062344139651,
+        "fpr": 0.000624999999609375
+      },
+      "5": {
+        "name": "DoS-GoldenEye",
+        "support": 200,
+        "accuracy": 0.98999999505,
+        "precision": 1.0,
+        "recall": 0.99,
+        "f1": 0.9949748743718593,
+        "fpr": 0.0
+      },
+      "6": {
+        "name": "DoS-Hulk",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0
+      },
+      "7": {
+        "name": "DoS-SlowHTTPTest",
+        "support": 200,
+        "accuracy": 0.999999995,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0
+      },
+      "8": {
+        "name": "DoS-Slowloris",
+        "support": 200,
+        "accuracy": 0.28999999855,
+        "precision": 0.2648401826484018,
+        "recall": 0.29,
+        "f1": 0.27684964200477324,
+        "fpr": 0.10062499993710937
+      },
+      "9": {
+        "name": "Benign",
+        "support": 200,
+        "accuracy": 0.199999999,
+        "precision": 0.21978021978021978,
+        "recall": 0.2,
+        "f1": 0.2094240837696335,
+        "fpr": 0.08874999994453124
+      }
+    },
+    "classification_report": {
+      "Botnet": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "BruteForce-SSH": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "DDoS-HOIC": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "DDoS-LOIC-HTTP": {
+        "precision": 0.9950248756218906,
+        "recall": 1.0,
+        "f1-score": 0.9975062344139651,
+        "support": 200.0
+      },
+      "DoS-GoldenEye": {
+        "precision": 1.0,
+        "recall": 0.99,
+        "f1-score": 0.9949748743718593,
+        "support": 200.0
+      },
+      "DoS-Hulk": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "DoS-SlowHTTPTest": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 200.0
+      },
+      "DoS-Slowloris": {
+        "precision": 0.2648401826484018,
+        "recall": 0.29,
+        "f1-score": 0.27684964200477324,
+        "support": 200.0
+      },
+      "Benign": {
+        "precision": 0.21978021978021978,
+        "recall": 0.2,
+        "f1-score": 0.2094240837696335,
+        "support": 200.0
+      },
+      "accuracy": 0.8311111111111111,
+      "macro avg": {
+        "precision": 0.831071697561168,
+        "recall": 0.8311111111111111,
+        "f1-score": 0.8309727593955812,
+        "support": 1800.0
+      },
+      "weighted avg": {
+        "precision": 0.831071697561168,
+        "recall": 0.8311111111111111,
+        "f1-score": 0.8309727593955814,
+        "support": 1800.0
+      }
+    },
+    "evaluation_protocol": "each_clean_graph_once"
+  }
+}

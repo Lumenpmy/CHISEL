@@ -1,0 +1,20 @@
+[GPU 3] Trial 21 parameters: {'lr': 0.012990827180968278, 'weight_decay': 2.1165773321170698e-05, 'num_epoch': 19, 'patience': 13, 'batch_size': 4096, 'bs_power': 12, 'confuse_ratio': None, 'fix_ratio': 0.0}
+[Trial 21 / GPU 3] Epoch 0: val_acc=0.1144, val_loss=2.650302, best_acc=0.1144, best_loss=2.650302, early_stop=0/13
+[Trial 21 / GPU 3] Epoch 1: val_acc=0.1111, val_loss=2.408647, best_acc=0.1144, best_loss=2.408647, early_stop=1/13
+[Trial 21 / GPU 3] Epoch 2: val_acc=0.3172, val_loss=1.944206, best_acc=0.3172, best_loss=1.944206, early_stop=0/13
+[Trial 21 / GPU 3] Epoch 3: val_acc=0.3300, val_loss=1.670446, best_acc=0.3300, best_loss=1.670446, early_stop=0/13
+[Trial 21 / GPU 3] Epoch 4: val_acc=0.4439, val_loss=1.416662, best_acc=0.4439, best_loss=1.416662, early_stop=0/13
+[Trial 21 / GPU 3] Epoch 5: val_acc=0.4189, val_loss=1.192935, best_acc=0.4439, best_loss=1.192935, early_stop=1/13
+[Trial 21 / GPU 3] Epoch 6: val_acc=0.7178, val_loss=0.834531, best_acc=0.7178, best_loss=0.834531, early_stop=0/13
+[Trial 21 / GPU 3] Epoch 7: val_acc=0.7750, val_loss=0.617374, best_acc=0.7750, best_loss=0.617374, early_stop=0/13
+[Trial 21 / GPU 3] Epoch 8: val_acc=0.6583, val_loss=0.654247, best_acc=0.7750, best_loss=0.617374, early_stop=1/13
+[Trial 21 / GPU 3] Epoch 9: val_acc=0.8150, val_loss=0.543735, best_acc=0.8150, best_loss=0.543735, early_stop=0/13
+[Trial 21 / GPU 3] Epoch 10: val_acc=0.7922, val_loss=0.587511, best_acc=0.8150, best_loss=0.543735, early_stop=1/13
+[Trial 21 / GPU 3] Epoch 11: val_acc=0.8672, val_loss=0.594395, best_acc=0.8672, best_loss=0.543735, early_stop=0/13
+[Trial 21 / GPU 3] Epoch 12: val_acc=0.8572, val_loss=0.657253, best_acc=0.8672, best_loss=0.543735, early_stop=1/13
+[Trial 21 / GPU 3] Epoch 13: val_acc=0.8917, val_loss=0.450719, best_acc=0.8917, best_loss=0.450719, early_stop=0/13
+[Trial 21 / GPU 3] Epoch 14: val_acc=0.9417, val_loss=0.344333, best_acc=0.9417, best_loss=0.344333, early_stop=0/13
+[Trial 21 / GPU 3] Epoch 15: val_acc=0.9278, val_loss=0.321383, best_acc=0.9417, best_loss=0.321383, early_stop=1/13
+[Trial 21 / GPU 3] Epoch 16: val_acc=0.9478, val_loss=0.263837, best_acc=0.9478, best_loss=0.263837, early_stop=0/13
+[Trial 21 / GPU 3] Epoch 17: val_acc=0.9461, val_loss=0.250358, best_acc=0.9478, best_loss=0.250358, early_stop=1/13
+[Trial 21 / GPU 3] Epoch 18: val_acc=0.9511, val_loss=0.197218, best_acc=0.9511, best_loss=0.197218, early_stop=0/13

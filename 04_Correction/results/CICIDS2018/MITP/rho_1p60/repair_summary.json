@@ -1,0 +1,179 @@
+{
+  "run": {
+    "method": "frozen_layer1_kernel_margin_repair",
+    "dataset": "CICIDS2018",
+    "attack": "MITP",
+    "ratio": 1.6,
+    "attack_pair_discovered_by_hsh": [
+      8,
+      9
+    ],
+    "seed": 42,
+    "source_hsh_cache": "/home/phc/pmy/PycharmProjects/CHISEL/03_Poison_Identification/results/CICIDS2018/MITP/rho_1p60/hsh_results.pt",
+    "victim_model": "/home/phc/pmy/PycharmProjects/CHISEL/optuna_results/CICIDS2018/9class/8_9/rho_1p60/best_model.pth",
+    "train_graphs": "/home/phc/pmy/PycharmProjects/CHISEL/optuna_results/CICIDS2018/9class/8_9/rho_1p60/_trial_data_train_optuna_8_9_rho_1p6/train_subsets.pt",
+    "eval_graphs": "/home/phc/pmy/PycharmProjects/CHISEL/optuna_results/CICIDS2018/9class/8_9/rho_1p60/_trial_data_train_optuna_8_9_rho_1p6/eval_datasets.pt",
+    "pool_mode": "legacy",
+    "batch_size": 128,
+    "max_corr_per_class": 256,
+    "margin_target": 3.0,
+    "lambda_selection": "training_only_class_balanced_loo",
+    "verification": "simulated_manual_audit_train_only",
+    "uses_validation_labels_for_training_or_selection": false,
+    "uses_test_labels_for_training_or_selection": false,
+    "source_summary": {
+      "method": "one_shot_frozen_graphsage_layer1_kernel_margin_repair",
+      "source_counts": {
+        "8": {
+          "verified": 3,
+          "corr_used": 256,
+          "corr_available": 1322,
+          "corr_excluded_verified_overlap": 0,
+          "corr_excluded_conflict_with_verified": 0
+        },
+        "9": {
+          "verified": 5,
+          "corr_used": 48,
+          "corr_available": 48,
+          "corr_excluded_verified_overlap": 0,
+          "corr_excluded_conflict_with_verified": 0
+        }
+      },
+      "source_overlap_audit": {
+        "verified_corr_overlap_removed": 0,
+        "verified_vs_hsh_label_conflicts": 0,
+        "policy": "verified_clean_overrides_HSH_Corr_across_both_classes",
+        "upstream_hsh_cache_unchanged": true
+      },
+      "pool_mode": "legacy",
+      "n_train": 14400,
+      "n_sources": 312,
+      "n_corr": 1370,
+      "n_retain": 13030,
+      "selected_lambda": 0.03,
+      "lambda_loo_candidates": [
+        {
+          "lam": 0.03,
+          "balanced_loo_logloss": 0.15853288478610275,
+          "balanced_loo_accuracy": 0.9678371093465433
+        },
+        {
+          "lam": 0.1,
+          "balanced_loo_logloss": 0.18967136706195187,
+          "balanced_loo_accuracy": 0.9526116412908866
+        },
+        {
+          "lam": 0.3,
+          "balanced_loo_logloss": 0.24438054552541827,
+          "balanced_loo_accuracy": 0.9279522109710789
+        },
+        {
+          "lam": 1.0,
+          "balanced_loo_logloss": 0.3498634363989108,
+          "balanced_loo_accuracy": 0.8938588183871203
+        },
+        {
+          "lam": 3.0,
+          "balanced_loo_logloss": 0.561496207064994,
+          "balanced_loo_accuracy": 0.8550302323887229
+        }
+      ],
+      "kernel_sigma": 1.5339952633587834,
+      "train_predictions_changed": 2255,
+      "train_predictions_changed_among_pair_retain": 1034,
+      "uses_observed_pair_retain_ce": false,
+      "uses_poisoned_validation_for_selection": false,
+      "uses_clean_test_for_fit_or_selection": false,
+      "kernel_fit_uses_train_ground_truth_directly": false,
+      "upstream_hsh_verified_clean_anchors_simulate_manual_audit_using_train_ground_truth": true,
+      "fit_device": "CPU float64/scipy.linalg (matches prior tested one-shot implementation)",
+      "feature_extraction_device": "cuda:0"
+    }
+  },
+  "clean_test": {
+    "original": {
+      "test_acc": 0.8311111111111111,
+      "test_f1_micro": 0.8311111111111111,
+      "test_fpr": 0.021111111097916666,
+      "test_corr_acc": 0.244999998775,
+      "test_retain_acc": 0.9985714235785714,
+      "per_class_accuracy": {
+        "1": 0.999999995,
+        "2": 0.999999995,
+        "3": 0.999999995,
+        "4": 0.999999995,
+        "5": 0.98999999505,
+        "6": 0.999999995,
+        "7": 0.999999995,
+        "8": 0.28999999855,
+        "9": 0.199999999
+      },
+      "asr_a_to_b": 0.71,
+      "asr_b_to_a": 0.795,
+      "asr_macro": 0.7525,
+      "asr_support_a": 200,
+      "asr_support_b": 200,
+      "asr_count_a_to_b": 142,
+      "asr_count_b_to_a": 159
+    },
+    "repaired": {
+      "test_acc": 0.9755555555555555,
+      "test_f1_micro": 0.9755555555555555,
+      "test_fpr": 0.0030555555536458333,
+      "test_corr_acc": 0.8949999955250001,
+      "test_retain_acc": 0.9985714235785714,
+      "per_class_accuracy": {
+        "1": 0.999999995,
+        "2": 0.999999995,
+        "3": 0.999999995,
+        "4": 0.999999995,
+        "5": 0.98999999505,
+        "6": 0.999999995,
+        "7": 0.999999995,
+        "8": 0.999999995,
+        "9": 0.78999999605
+      },
+      "asr_a_to_b": 0.0,
+      "asr_b_to_a": 0.205,
+      "asr_macro": 0.1025,
+      "asr_support_a": 200,
+      "asr_support_b": 200,
+      "asr_count_a_to_b": 0,
+      "asr_count_b_to_a": 41
+    }
+  },
+  "validation_observed": {
+    "original": {
+      "pair_macro_accuracy": 0.9441747572815534,
+      "other_class_macro_accuracy": 1.0,
+      "overall_accuracy": 0.9872222222222222,
+      "per_class_accuracy": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 1.0,
+        "9": 0.8883495145631068
+      }
+    },
+    "repaired": {
+      "pair_macro_accuracy": 0.24489540586527875,
+      "other_class_macro_accuracy": 1.0,
+      "overall_accuracy": 0.8316666666666667,
+      "per_class_accuracy": {
+        "1": 1.0,
+        "2": 1.0,
+        "3": 1.0,
+        "4": 1.0,
+        "5": 1.0,
+        "6": 1.0,
+        "7": 1.0,
+        "8": 0.3247422680412371,
+        "9": 0.1650485436893204
+      }
+    }
+  }
+}

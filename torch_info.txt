@@ -1,0 +1,4 @@
+PyTorch: 2.6.0+cu124
+CUDA: 12.4
+cuDNN: 90100
+GPU: NVIDIA GeForce RTX 4090

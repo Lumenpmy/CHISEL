@@ -1,0 +1,20 @@
+{
+  "learning_rate": 0.008431013932082471,
+  "weight_decay": 2.498713568466942e-07,
+  "num_epoch": 26,
+  "patience": 16,
+  "bs_power": 5,
+  "best_loss": 0.023128502964795936,
+  "timestamp": "20261117_1402",
+  "dataset_name": "CICIDS2018",
+  "num_classes": 9,
+  "label_a": 8,
+  "label_b": 9,
+  "confuse_ratio": 1.6,
+  "fix_ratio": 0.0,
+  "poison_validation": true,
+  "seed": 42,
+  "trial_number": 5,
+  "reference_world_size": 5,
+  "train_batch_mode": "merged"
+}

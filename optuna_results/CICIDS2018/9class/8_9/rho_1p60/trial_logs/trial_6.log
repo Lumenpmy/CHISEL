@@ -1,0 +1,5 @@
+[GPU 3] Trial 6 parameters: {'lr': 0.00109074758351577, 'weight_decay': 1.5619562520792713e-07, 'num_epoch': 4, 'patience': 4, 'batch_size': 16384, 'bs_power': 14, 'confuse_ratio': None, 'fix_ratio': 0.0}
+[Trial 6 / GPU 3] Epoch 0: val_acc=0.3844, val_loss=2.103929, best_acc=0.3844, best_loss=2.103929, early_stop=0/4
+[Trial 6 / GPU 3] Epoch 1: val_acc=0.3117, val_loss=2.013105, best_acc=0.3844, best_loss=2.013105, early_stop=1/4
+[Trial 6 / GPU 3] Epoch 2: val_acc=0.3100, val_loss=1.933559, best_acc=0.3844, best_loss=1.933559, early_stop=2/4
+[Trial 6 / GPU 3] Epoch 3: val_acc=0.4211, val_loss=1.867460, best_acc=0.4211, best_loss=1.867460, early_stop=0/4

@@ -1,0 +1,11 @@
+{
+  "format_version": 1,
+  "dataset_name": "CICIDS2018",
+  "num_classes": 9,
+  "seed": 42,
+  "num_counts": 10,
+  "poison_validation": true,
+  "input_csv": "/home/phc/pmy/PycharmProjects/CHISEL/01_feature_extract/CICIDS2018_features_sampled_N10_K2000.csv",
+  "input_csv_size": 81479602,
+  "input_csv_mtime_ns": 1794821234621441411
+}

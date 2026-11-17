@@ -1,0 +1,24 @@
+{
+  "pair": [
+    8,
+    9
+  ],
+  "original": {
+    "asr_a_to_b": 0.71,
+    "asr_b_to_a": 0.795,
+    "asr_macro": 0.7525,
+    "asr_support_a": 200,
+    "asr_support_b": 200,
+    "asr_count_a_to_b": 142,
+    "asr_count_b_to_a": 159
+  },
+  "repaired": {
+    "asr_a_to_b": 0.0,
+    "asr_b_to_a": 0.205,
+    "asr_macro": 0.1025,
+    "asr_support_a": 200,
+    "asr_support_b": 200,
+    "asr_count_a_to_b": 0,
+    "asr_count_b_to_a": 41
+  }
+}

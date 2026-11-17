@@ -1,0 +1,16 @@
+{
+  "dataset_name": "CICIDS2018",
+  "num_classes": 9,
+  "label_a": 8,
+  "label_b": 9,
+  "seed": 42,
+  "confuse_ratio": 1.6,
+  "fix_ratio": 0.0,
+  "poison_validation": true,
+  "study_name": "train_optuna_8_9_rho_1p6",
+  "objective": "min_best_epoch_val_loss",
+  "checkpoint_selection": "best_epoch_val_accuracy",
+  "batch_size": "2**bs_power per reference rank",
+  "reference_world_size": 5,
+  "train_batch_mode": "merged"
+}

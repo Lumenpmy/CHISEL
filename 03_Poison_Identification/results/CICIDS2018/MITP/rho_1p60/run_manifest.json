@@ -1,0 +1,21 @@
+{
+  "dataset_name": "CICIDS2018",
+  "num_classes": 9,
+  "attack_name": "MITP",
+  "confuse_ratio": 1.6,
+  "seed": 42,
+  "pool_mode": "legacy",
+  "audit_sampling_ratio": 0.015,
+  "audit_min_samples": 5,
+  "detected_pair": [
+    8,
+    9
+  ],
+  "victim_model_path": "/home/phc/pmy/PycharmProjects/CHISEL/optuna_results/CICIDS2018/9class/8_9/rho_1p60/best_model.pth",
+  "train_graphs": "/home/phc/pmy/PycharmProjects/CHISEL/optuna_results/CICIDS2018/9class/8_9/rho_1p60/_trial_data_train_optuna_8_9_rho_1p6/train_subsets.pt",
+  "eval_graphs": "/home/phc/pmy/PycharmProjects/CHISEL/optuna_results/CICIDS2018/9class/8_9/rho_1p60/_trial_data_train_optuna_8_9_rho_1p6/eval_datasets.pt",
+  "poison_validation": true,
+  "attack_pair_source": "reciprocal_mismatches_in_randomly_audited_training_samples",
+  "clean_test_usage": "none",
+  "validation_audit_usage": "none"
+}

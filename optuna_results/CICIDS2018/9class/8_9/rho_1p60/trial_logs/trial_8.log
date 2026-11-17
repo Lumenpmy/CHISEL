@@ -1,0 +1,3 @@
+[GPU 0] Trial 8 parameters: {'lr': 4.075596440072871e-06, 'weight_decay': 2.9257577949824373e-05, 'num_epoch': 2, 'patience': 2, 'batch_size': 128, 'bs_power': 7, 'confuse_ratio': None, 'fix_ratio': 0.0}
+[Trial 8 / GPU 0] Epoch 0: val_acc=0.0739, val_loss=2.218493, best_acc=0.0739, best_loss=2.218493, early_stop=0/2
+[Trial 8 / GPU 0] Epoch 1: val_acc=0.0767, val_loss=2.205678, best_acc=0.0767, best_loss=2.205678, early_stop=0/2

@@ -1,0 +1,7 @@
+[GPU 0] Trial 11 parameters: {'lr': 0.04067908494359546, 'weight_decay': 4.1633940226693666e-08, 'num_epoch': 10, 'patience': 1, 'batch_size': 256, 'bs_power': 8, 'confuse_ratio': None, 'fix_ratio': 0.0}
+[Trial 11 / GPU 0] Epoch 0: val_acc=0.3978, val_loss=1.326728, best_acc=0.3978, best_loss=1.326728, early_stop=0/1
+[Trial 11 / GPU 0] Epoch 1: val_acc=0.8217, val_loss=0.560033, best_acc=0.8217, best_loss=0.560033, early_stop=0/1
+[Trial 11 / GPU 0] Epoch 2: val_acc=0.8433, val_loss=0.318596, best_acc=0.8433, best_loss=0.318596, early_stop=0/1
+[Trial 11 / GPU 0] Epoch 3: val_acc=0.8600, val_loss=0.215712, best_acc=0.8600, best_loss=0.215712, early_stop=0/1
+[Trial 11 / GPU 0] Epoch 4: val_acc=0.8911, val_loss=0.191857, best_acc=0.8911, best_loss=0.191857, early_stop=0/1
+[Trial 11 / GPU 0] Epoch 5: val_acc=0.8656, val_loss=0.434601, best_acc=0.8911, best_loss=0.191857, early_stop=1/1
